@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f4f4;
+}
+.container{
+  width: 400px;
+  margin: 100px auto;
+}
+.card{
+background-color: #373f4d;
+color: #f4f4f4;
+border-radius: 15px;
+text-align: center;
+padding: 60px 50px;
+}
+ 
+.card h1{
+  font-size: 22px;
+  margin-bottom: 15px;
+  font-weight: 300;
+}
+.card p{
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+.card input[type="text"]{
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 20px;
+ background: #571f7d;
+background: linear-gradient(90deg, rgba(87, 31, 125, 1) 37%, rgba(253, 29, 29, 1) 61%, rgba(252, 176, 69, 1) 100%);
+  color: #f4f4f4;
+}
+ 
+.card button[type="submit"]{
+  background-color: #f4f4f4;
+  color: #373f4d;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+ 
+.card button[type="submit"]:hover{
+  background-color: #373f4d;
+  color: #f4f4f4;
+}
+ 
